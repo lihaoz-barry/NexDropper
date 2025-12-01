@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NexDropper</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo">📦</div>
+      <div>
+        <h1>NexDropper</h1>
+        <p class="subtitle">v1.4.0 精确版</p>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="status" id="status">
+        <span class="status-icon">ℹ️</span>
+        <span id="status-text">等待检测...</span>
+      </div>
+
+      <button id="download-btn" class="download-btn" disabled>
+        <span id="btn-text">下载描述图片</span>
+      </button>
+    </div>
+
+    <div class="footer">
+      <p class="tip">💡 使用精确usemap选择器</p>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>
